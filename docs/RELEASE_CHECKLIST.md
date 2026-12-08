@@ -1,6 +1,7 @@
 # Submission release gate
 
-- [ ] Confirm team roster and attribution.
+- [x] Record team roster supplied by project owner.
+- [ ] Confirm individual contributions and attribution with team.
 - [ ] Import actual application source without secrets.
 - [ ] Verify startup instructions on Pi.
 - [ ] Upload reviewed original project photographs and cropped dashboard evidence.

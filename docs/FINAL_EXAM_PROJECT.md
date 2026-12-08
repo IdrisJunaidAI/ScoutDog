@@ -1,5 +1,11 @@
 # ITAI 2374 final examination package
 
+**Project:** ScoutDog V1.0 | **Institution:** Houston Community College | **Team:** 3
+
+**Team members:** Armani Roblero Mejia, Esbeide Ibarra, Ibrahim Hasan, and Idris Junaid.
+
+See [team collaboration](TEAM_COLLABORATION.md) for attribution.
+
 The [prior examination checklist](https://github.com/IdrisJunaidAI/PiDog-TempSense-AI/blob/main/docs/FINAL_EXAM_PROJECT.md) records these instructor specifications. Reconfirm against Canvas.
 
 | Item | Specification | Status |

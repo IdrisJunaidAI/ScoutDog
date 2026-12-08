@@ -69,4 +69,10 @@ Use a clear, level indoor test area and a supervising operator. Forward ultrason
 
 This project succeeds the earlier [PiDog TempSense AI](https://github.com/IdrisJunaidAI/PiDog-TempSense-AI) concept. Its GY906/MLX90614 temperature work is historical, not part of ScoutDog V1.0. See [references](docs/REFERENCES.md) and [team credit](docs/TEAM_COLLABORATION.md).
 
-Maintainer: **Idris Junaid** | HCC ITAI 2374 | Team 3 (prior project team; current contributions to be confirmed).
+## ScoutDog project team
+
+**Houston Community College | ITAI 2374 | Team 3**
+
+Armani Roblero Mejia, Esbeide Ibarra, Ibrahim Hasan, and Idris Junaid.
+
+Repository maintainer: **Idris Junaid**. See [team attribution](docs/TEAM_COLLABORATION.md) for collaboration and contribution records.
