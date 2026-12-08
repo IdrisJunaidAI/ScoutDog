@@ -6,9 +6,9 @@ Houston Community College • ITAI 2374 Robotics Systems and Applications • Fa
 
 ![Scope](https://img.shields.io/badge/scope-web%20control-2563eb) ![Status](https://img.shields.io/badge/status-integration%20evidence-amber) ![Platform](https://img.shields.io/badge/platform-Raspberry%20Pi%205-64748b)
 
-> **Release status:** Hardware and dashboard evidence are available. The original ScoutDog application source, integrated patrol recording and executed verification results have not yet been imported. This repository is a capstone documentation baseline, not a deployable application release.
+> **Release status:** Hardware and dashboard evidence exists in the prepared capstone package; original photographs are pending upload to this repository. The original ScoutDog application source, integrated patrol recording and executed verification results have not yet been imported. This repository is a capstone documentation baseline, not a deployable application release.
 
-![Actual ScoutDog prototype](assets/photos/three_quarter.jpg)
+Actual prototype photographs are listed in the [evidence register](docs/EVIDENCE.md), pending upload.
 
 ## Project overview
 
@@ -34,15 +34,13 @@ ScoutDog extends the SunFounder PiDog platform with an OwlSight RGB camera and a
 
 ## Physical implementation
 
-| Vision stack | Robot HAT+ 5 |
-| --- | --- |
-| ![Actual camera and HuskyLens](assets/photos/vision_stack.jpg) | ![Actual Robot HAT](assets/photos/robot_hat.jpg) |
+The physical prototype photographs document the vision stack and Robot HAT+ 5.
 
 The RGB camera provides environmental imagery. HuskyLens performs onboard recognition and reports structured results through I2C. The ultrasonic sensor reports forward distance. The Raspberry Pi 5 coordinates the web application and robot control through Robot HAT+ 5.
 
 ## Mission Control evidence
 
-![Cropped dashboard telemetry, actual photograph](assets/dashboard/telemetry_updated.jpg)
+Cropped dashboard photographs are pending upload; displayed readings are transcribed below.
 
 Observed interface labels include 1280 × 720, continuous autofocus, Save photo, distance, battery voltage, processor temperature, HuskyLens connected, recognition mode, movement commands and Stop & disable motion. The dashboard reports head movements are disabled because of added payload. Tag recognition was selected, with zero detections in the supplied images. An AI patrol section is visible but its execution has not been established.
 
