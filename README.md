@@ -76,3 +76,67 @@ This project succeeds the earlier [PiDog TempSense AI](https://github.com/IdrisJ
 Armani Roblero Mejia, Esbeide Ibarra, Ibrahim Hasan, and Idris Junaid.
 
 Repository maintainer: **Idris Junaid**. See [team attribution](docs/TEAM_COLLABORATION.md) for collaboration and contribution records.
+
+## Technical experience
+
+The ScoutDog capstone builds on practical robotics coursework and my broader professional experience in scientific research, quality assurance and technology development.
+
+### Software and artificial intelligence
+
+| Area | Experience |
+| --- | --- |
+| Python programming | Robotics scripting, sensor data processing and application integration |
+| Linux and SSH | Raspberry Pi configuration, remote access and troubleshooting |
+| Computer vision and edge AI | RGB camera integration, HuskyLens recognition and environmental perception |
+| Large language models and Ollama | Exploration of local AI models and intelligent interaction in earlier coursework |
+| Web applications | Mission Control interface, visual monitoring, telemetry and operator controls |
+| Human robot interaction (HRI) | Supervised teleoperation, intuitive controls and responsible robotic interaction |
+| Software troubleshooting | Integration debugging, fault investigation and verification planning |
+
+### Hardware and embedded systems
+
+* Raspberry Pi 5 and SunFounder Robot HAT+ 5
+* Quadruped assembly, servo calibration and motion control
+* I2C communication, ultrasonic sensing and AI vision integration
+* Hardware troubleshooting, power and processor temperature monitoring
+* Mechanical payload considerations and hardware/software integration
+
+### Professional and engineering skills
+
+* Team collaboration, technical research and independent learning
+* Critical thinking, structured problem solving and root cause investigation
+* Quality assurance, risk assessment, verification and validation planning
+* Technical documentation, evidence management and responsible engineering
+
+These areas describe coursework, professional experience and practical exposure; they do not imply that every proposed ScoutDog feature has passed physical verification.
+
+## Research interests
+
+* Humanoid and quadruped robotics
+* AI integration with embedded systems and autonomous robotics
+* Human robot interaction and multimodal perception
+* Machine learning, computer vision and edge intelligence
+* Healthcare, pharmaceutical and biotechnology robotics
+* AI quality engineering, system reliability and responsible automation
+
+## Future goals
+
+My academic journey in artificial intelligence at Houston Community College builds on an established background in chemistry, biopharmaceutical manufacturing and quality assurance. ScoutDog represents a practical opportunity to connect that scientific and regulated industry experience with intelligent robotic systems.
+
+I intend to deepen my expertise in robotics, machine learning, embedded computing and human robot interaction through personal projects, collaborative research and practical learning opportunities. My longer term objective is to develop reliable AI and robotics solutions that address meaningful challenges in healthcare, pharmaceutical operations and industrial automation.
+
+I am particularly interested in applying quality engineering, risk management and verification principles to intelligent systems so that innovation is accompanied by measurable performance, safety and accountability.
+
+This portfolio will continue to evolve as I develop new capabilities, document experimental findings and collaborate with students, researchers and industry professionals.
+
+## Connect with me
+
+I welcome professional collaboration, technical discussions and research opportunities in artificial intelligence, robotics, healthcare technology and quality engineering.
+
+**Idris Junaid** | Repository maintainer | Houston Community College | ITAI 2374
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20Idris%20Junaid-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/idris-junaid-045b1b1bb/) [![School email](https://img.shields.io/badge/Email-HCC-334155?logo=gmail&logoColor=white)](mailto:idris.junaid@hccs.edu)
+
+## License and attribution
+
+The ScoutDog repository does not yet have a confirmed project license. The historical TempSense MIT license does not automatically establish licensing for ScoutDog. Third party components retain their respective licenses. See [team attribution](docs/TEAM_COLLABORATION.md) for collaboration and provenance.
