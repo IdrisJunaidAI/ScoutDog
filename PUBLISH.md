@@ -1,19 +1,9 @@
-# Publish the separate repository
+# Maintaining this repository
 
-The GitHub connector used in this conversation cannot create repositories. The original repository remains untouched. Review this package and import actual application source before treating it as a submission.
+This is the existing group repository at https://github.com/IdrisJunaidAI/ScoutDog. Keep changes reviewable, preserve team contributions, and review the current remote branch before pushing. Do not create a replacement repository when updating the project.
 
-From an extracted `ScoutDog-Capstone` directory, with Git and GitHub CLI installed and authenticated as IdrisJunaidAI:
+The actual application lives in `src/scoutdog_dashboard`. Reports and presentation files live in `docs`. Keep the application folder structure intact and use its `RUNNING.txt` instructions. Run `python3 scripts/check_repository.py` for documentation links and ledger integrity, then run the application tests from the application directory.
 
-```bash
- gh auth status
- git init -b main
- python3 scripts/check_repository.py
- git add .
- git diff --cached --stat
- git commit -m "Initialize ScoutDog capstone documentation and evidence"
- gh repo create IdrisJunaidAI/ScoutDog --private --source=. --remote=origin --push
-```
+Exclude passwords, keys, `.env` files, machine-specific SSH details, private session logs, build caches, and unreviewed personal media. Third-party components retain their own licenses; this project does not assign a new license on their behalf. Review the contents of any video or photograph before publishing it.
 
-The private visibility is a conservative default until the team approves publication; grant the instructor access or make public after review. If the repository already exists, do not overwrite it. Review and merge the files instead. After creating it, use the actual repository URL as the submission link once all required files and verification are complete.
-
-Alternative: create an empty repository in GitHub's web interface and upload the extracted folder contents using Git. Do not upload the ZIP itself as the only repository file.
+A commit records project artifacts. The [deliverable status](docs/RELEASE_CHECKLIST.md) separately tracks the demonstration and live examination requirements.

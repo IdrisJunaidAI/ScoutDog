@@ -1,14 +1,14 @@
 # ScoutDog | Mission Control
 
-**AI powered quadruped patrol and real time visual monitoring**
+**Supervised quadruped control, visual monitoring and local AI**
 
 Houston Community College • ITAI 2374 Robotics Systems and Applications • Fall 2026 • Academic capstone V1.0
 
 ![Scope](https://img.shields.io/badge/scope-web%20control-2563eb) ![Status](https://img.shields.io/badge/status-integration%20evidence-amber) ![Platform](https://img.shields.io/badge/platform-Raspberry%20Pi%205-64748b)
 
-> **Release status:** Hardware and dashboard evidence exists in the prepared capstone package; original photographs are pending upload to this repository. The original ScoutDog application source, integrated patrol recording and executed verification results have not yet been imported. This repository is a capstone documentation baseline, not a deployable application release.
+> **Implementation status:** The working ScoutDog dashboard source, runtime instructions and 195 mocked tests are included. Hardware trials exercised manual motion, head controls, stationary AI watch and direct person following. A demonstration video has not yet been added. These observations do not establish reliable autonomous navigation or individual person identification.
 
-Actual prototype photographs are listed in the [evidence register](docs/EVIDENCE.md), pending upload.
+Historical prototype photographs and their availability are listed in the [evidence register](docs/EVIDENCE.md).
 
 ## Project overview
 
@@ -25,11 +25,15 @@ ScoutDog extends the SunFounder PiDog platform with an OwlSight RGB camera and a
 | [Dashboard](docs/DASHBOARD.md) | Observed controls and telemetry |
 | [Evidence register](docs/EVIDENCE.md) | Photographs, readings and evidence limitations |
 | [Verification plan](docs/VALIDATION_PLAN.md) | Acceptance criteria and execution instructions |
-| [Test execution log](tests/verification.csv) | Blank results for actual tests |
+| [Test execution log](tests/verification.csv) | Recorded acceptance status, with unrun cases retained |
 | [Ethical reflection](docs/ETHICS.md) | Privacy, safety and responsible operation |
 | [Team attribution](docs/TEAM_COLLABORATION.md) | Project provenance and credits |
 | [Demonstration storyboard](docs/DEMO.md) | Actual system recording plan |
-| [Source handoff](src/README.md) | Import the actual Mission Control source |
+| [Application source](src/README.md) | Run the actual dashboard and its tests |
+| [Technical report](docs/ScoutDog_Technical_Report.pdf) | Implementation, contributions and observed results |
+| [Project summary](docs/ScoutDog_Project_Summary.pdf) | Short project report |
+| [Presentation](docs/ScoutDog_Presentation.pptx) / [PDF](docs/ScoutDog_Presentation.pdf) | Twelve-slide team presentation |
+| [Verified results](docs/VERIFIED_RESULTS.md) | Mocked tests and bounded physical observations |
 | [Release checklist](docs/RELEASE_CHECKLIST.md) | Final quality gates |
 
 ## Physical implementation
@@ -40,9 +44,9 @@ The RGB camera provides environmental imagery. HuskyLens performs onboard recogn
 
 ## Mission Control evidence
 
-Cropped dashboard photographs are pending upload; displayed readings are transcribed below.
+The following readings and interface labels are historical observations from the earlier dashboard photographs.
 
-Observed interface labels include 1280 × 720, continuous autofocus, Save photo, distance, battery voltage, processor temperature, HuskyLens connected, recognition mode, movement commands and Stop & disable motion. The dashboard reports head movements are disabled because of added payload. Tag recognition was selected, with zero detections in the supplied images. An AI patrol section is visible but its execution has not been established.
+Observed interface labels included 1280 × 720, continuous autofocus, Save photo, distance, battery voltage, processor temperature, HuskyLens connected, recognition mode, movement commands and Stop & disable motion. At that earlier stage, head movements were disabled because of added payload. Tag recognition was selected, with zero detections in those images. The AI panel alone did not demonstrate execution.
 
 | Observations | Initial | Later |
 | --- | --- | --- |
@@ -53,17 +57,26 @@ Observed interface labels include 1280 × 720, continuous autofocus, Save photo,
 
 These are isolated displayed observations, not a controlled performance experiment or independent sensor calibration.
 
+The December 8 implementation now includes bounded head adjustments, continuous walking without intermediate Stand resets, seven acknowledged HuskyLens modes, bounded local-LLM patrol and a separate direct person-following loop. The operator confirmed head movement and improved walking after the gait correction. The final following run logged 20 completed forward cycles, four completed right curves and 29 movement dispatches including interrupted actions, before operator Stop at 16:40:52. These are command-log counts, not measured travel distances or proof of successful identity tracking. All 195 mocked tests passed locally and on the Pi. See the [technical report](docs/ScoutDog_Technical_Report.pdf) for limitations.
+
 ## Current scope
 
-Included: modified robot, dual vision, I2C integration, web dashboard, live visual monitoring and supervised patrol. Thermal camera, dedicated mobile app and physical remote are excluded. No new hardware expansion is required for the agreed submission.
+Included: modified robot, dual vision, I2C integration, web dashboard, live visual monitoring, supervised walking, bounded AI patrol and direct person following/search. Thermal camera, mapped navigation, dedicated mobile app and physical remote are excluded. Camera snapshot descriptions work as advisory output; the combined Camera-informed watch timed out in its recorded trial.
 
 ## Running the application
 
-The actual application source and runtime instructions must be supplied by the team. See [source handoff](src/README.md). No replacement mock application is represented as the working code. Do not run two robot control processes simultaneously.
+The application is in [src/scoutdog_dashboard](src/scoutdog_dashboard/), with [runtime instructions](src/scoutdog_dashboard/RUNNING.txt). For a computer preview:
+
+```sh
+cd src/scoutdog_dashboard
+python3 server.py --mode preview --port 8788
+```
+
+Open `http://127.0.0.1:8788/`. Preview uses illustrative telemetry and does not control hardware. The configured Pi uses `--mode robot --port 8787`, reached through an SSH tunnel. Do not run two robot control processes simultaneously.
 
 ## Safety
 
-Use a clear, level indoor test area and a supervising operator. Forward ultrasonic distance does not establish side or rear clearance. Keep head movement disabled until payload and servo limits are validated. Use a local stop policy and confirm communication failure behavior before free movement. Software stop is not a safety rated emergency stop. Do not publish a control server directly to the Internet.
+Use a clear, level indoor test area, unplug the charger and stay beside the robot. Manual walking and following allow missing ultrasonic echoes; known readings below 35 cm and sensor faults still stop motion. Forward sensing does not establish side, rear or edge clearance. Head controls use an initial Center command and bounded five-degree changes; displayed angles are commands, not physical feedback. Release Hold, press Space or Stop, or leave the page to disable motion. Lease expiry and driver faults also stop commands. Software stop does not remove servo torque; the physical power switch remains the hardware stop. Do not publish the control server directly to the Internet.
 
 ## Previous project and sources
 
