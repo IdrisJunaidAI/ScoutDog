@@ -1,0 +1,140 @@
+SCOUTDOG SOURCE CODE
+
+Keep the supplied folder structure: server.py, control.py, hardware.py, sensors.py,
+patrol.py, following.py, vision.py, head.py, enable_owlsight.py, and
+husky_labels.json belong together.
+index.html, app.js, and style.css belong in the static subdirectory.
+The test files belong in tests.
+
+Verified environment: Raspberry Pi 5, Debian Trixie, Python 3.13.5,
+PiDog 1.4.0, Robot HAT 2.5.8, and Picamera2 0.3.39. The sensor adapter
+also uses smbus2 and the system libcamera Python bindings. Camera analysis uses
+Pillow and the local Ollama service. Node.js is optional for the JavaScript
+syntax check listed below.
+
+For an interface-only preview on a computer:
+    python3 server.py --mode preview --port 8788
+    Open http://127.0.0.1:8788/
+Preview has no real robot or camera; its range value is illustrative.
+
+On the configured Pi, with its existing saved servo calibration:
+    python3 server.py --mode robot --port 8787
+The server binds to loopback. An SSH tunnel provides access from the operator's
+computer. Do not run a second server against hardware already owned by the
+installed scoutdog-dashboard service.
+
+The OwlSight OV64A40 uses CAM/DISP1 and its appropriate boot overlay. The supplied
+enable_owlsight.py helper backs up and edits the Pi boot configuration; it requires
+administrator access and a reboot. It is not needed for a computer preview.
+
+Starting the dashboard does not initialize servos. Clicking a motion control
+initializes and arms the legs and tail as needed. Walking controls automatically
+complete Stand first. There is no separate initialization checklist in the UI.
+Stay beside the robot on a clear floor with its charger unplugged; the dashboard
+cannot detect the cable.
+
+Gait speed can be changed while idle: standalone forward cycles including Stand
+entry/exit model approximately 8 seconds for Slow, 4 seconds for Normal (the
+default), and 3.3 seconds for Brisk. Continuous cycles skip intermediate Stand
+transitions. A cycle retains its selected constant frame cadence throughout;
+the next cycle uses a newly selected preset. These are modeled cycle durations,
+not measured travel speeds. The installed vendor leg-speed ceiling is 428 degrees
+per second. Turns use curved forward paths rather than rotation in place; allow
+room for forward travel while turning. Do not infer gait quality from estimates.
+
+Head controls require an explicit Center head command first, followed by bounded
+five-degree adjustments. Legs/tail initialization never automatically centers
+the head. HeadMotor reads saved calibration and uses the actual I2C address from
+the existing leg servo, rather than assuming a fixed HAT address. An initial
+wrong-address attempt failed; corrected Center completed at 16:13:35 and a
+five-degree upward adjustment at 16:13:41 on December 8. The operator confirmed
+head movement worked. The loaded head previously sagged, and displayed angles
+are commands, not physical position feedback.
+
+Forward, reverse, and turn buttons request one action. Their supervised walking
+profile permits missing or stale echoes, but a retained valid distance below
+35 cm or a terminal range-sensor fault still blocks movement. This is not
+obstacle avoidance: the sensor faces forward and does not cover sides or edges.
+The default controller API still requires fresh range unless explicitly overridden.
+
+Hold to walk forward repeats forward cycles while pressed. Release, Space,
+Stop motion, or leaving the page stops and disables motion. Missing hold renewal
+for 0.6 seconds, the 1.2-second control lease, driver faults, and the ten-second
+action timeout remain enforced. Software stop cancels future commands without
+removing servo torque; the physical power switch remains the hardware stop.
+
+Object recognition ID 1 was confirmed as person on this hardware. Learned IDs
+are algorithm-specific; update husky_labels.json after changing learned targets.
+
+The local planner uses llama3.2:3b and accepts only validated action/mode choices.
+Person watch patrol checks Object recognition, then Face recognition, before a
+forward choice. Object ID 1 or any face block stops the session independently of
+model latency, including during motion. This does not infer identity or threats.
+AI walking selects Brisk. Each AI forward decision permits up to three
+consecutive cycles, with ownership, current sensor observations, clearance,
+and remaining time rechecked before each cycle. There is no new model call
+between those cycles. The batch ends early if a guard blocks it. Walking remains
+bounded by 120 seconds, 12 total forward cycles, and 48 AI decisions; there are
+no AI patrol turns or reverse. Missing echoes are permitted in the dashboard's
+walking profile. Fresh range, when available, must clear 50 cm before an AI step;
+retained readings below 35 cm and terminal sensor faults still block movement.
+Watch in place does not move servos. Keep the page visible and do not change the
+HUSKYLENS physical mode button during an AI session.
+
+Person following is a separate direct sensor loop, without an LLM call per
+movement. Start following automatically prepares Stand and centers head yaw. It
+selects Brisk and waits for Object recognition acknowledgement, a fresh sensor
+generation, and one stable ID 1 detection. ID 1 is the person category confirmed
+on this configuration, not recognition of an individual. OwlSight does not steer
+this mode. Initial absence waits stationary; multiple people pause rather than
+selecting an individual. The loop chooses left below image x=115, right above
+x=205, and forward between them. Turns are curved forward movements.
+
+A fresh distance below 65 cm or a large person box pauses following. Resume
+requires a smaller box and, when fresh distance is available, more than 80 cm.
+Image box size is only a heuristic, not a measured distance. Pause cancels the
+active walking action while retaining ownership, then restores Stand after the
+cancelled worker is idle. It does not repeatedly interrupt that recovery pose.
+
+After a target has first been acquired, target absence in fresh valid frames
+starts continuous search: at most one turn toward the last known side, then
+forward cycles until reacquisition or Stop. There is no three-cycle grouping,
+session deadline, or cycle-count cap in following/search. This may continue
+walking without a person visible; supervise it on a clear floor and use Stop.
+Sensor disconnection, age above 0.7 seconds, changed mode/generation, driver
+faults, loss of the 1.2-second browser lease, or per-action timeout stops it.
+Missing ultrasonic echoes are allowed; retained readings below 35 cm and sensor
+faults still block movement. A near pause remains latched until a single person
+is visibly farther away. Do not change the physical sensor mode during following.
+
+Optional stationary camera descriptions use qwen3-vl:2b-instruct and take about
+two minutes on this Pi. They analyze an earlier snapshot, not a live navigation
+map. The combined Camera-informed watch timed out in its recorded test and
+remains experimental. No cloud API key is required. Both models must already be
+available in the local Ollama service for their respective features to run.
+
+Stationary Person watch was observed at 16:05:45–16:05:49 on December 8: the AI
+selected Object recognition, the sensor acknowledged it, and a real person
+stopped the session, with zero walking cycles. A Normal-speed hold completed
+two cycles and part of a third before release/Stop at 16:14:08. Distance was
+unavailable; the operator confirmed faster, balanced walking. A later AI walking
+run from 16:15:20–16:17:14 completed four Normal-speed cycles and disarmed near
+its time budget. An earlier three-cycle patrol was jerky. Later Brisk AI patrol
+batches have not been physically verified. The corrected continuous-gait and
+following observations appear below. Mocked tests supplement these observations.
+
+Software tests:
+    python3 -m unittest discover -s tests -v
+    node --check static/app.js
+Pillow is needed for the camera image tests. Passing mocked tests does not
+establish physical gait quality or autonomous navigation.
+
+Latest recorded checks: 195 mocked tests passed locally and on the Pi. A corrected
+12-second Brisk continuous-gait check completed three cycles plus part of a fourth;
+the operator reported a marked improvement after intermediate Stand resets were
+removed. Continuous gait now joins frames directly between strides. A subsequent
+live following run logged 20 completed forward cycles and four completed right
+curves, continued searching through missing detections, and paused/restored Stand
+for near or multiple person detections. Operator Stop ended the run at 16:40:52.
+These command logs do not establish robust room navigation or identity tracking.
+See the accompanying report for the scope of verified behavior.
