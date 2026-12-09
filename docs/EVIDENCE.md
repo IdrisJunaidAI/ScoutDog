@@ -1,6 +1,6 @@
 # Evidence register
 
-The prepared capstone ZIP contains nine actual photographs. The repository currently contains their inventory and transcribed observations; binary image upload is pending. Dashboard photographs in the package were cropped to exclude unrelated screen content. Review for privacy before public upload.
+The earlier capstone package inventories nine prototype photographs. Their binary files are not present in this repository. The table below preserves that historical inventory and its transcribed observations. Current application and bench results are documented separately in [Verified results](VERIFIED_RESULTS.md), the [technical report](ScoutDog_Technical_Report.pdf), and the [project summary](ScoutDog_Project_Summary.pdf). No final demonstration recording has been supplied for this update.
 
 | ID | Expected file path | Supports | Does not establish |
 | --- | --- | --- | --- |

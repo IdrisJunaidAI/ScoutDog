@@ -13,7 +13,7 @@ Houston Community College | ITAI 2374 Robotics Systems and Applications | Fall 2
 
 Repository maintainer: Idris Junaid.
 
-The current roster was supplied by the project owner. Individual technical contributions and roles are not yet documented and should be confirmed by the team before final submission. Repository maintenance does not imply exclusive authorship.
+The team added HUSKYLENS, modified the head to accommodate the upgraded OwlSight camera, and installed Raspberry Pi heat sinks for passive cooling. These are the confirmed collective hardware contributions. No controlled cooling improvement is claimed. Individual task assignments have not been established, and repository maintenance does not imply exclusive authorship. The application extends SunFounder action definitions and drivers with the dashboard, sensor integration, command supervision, local planning, and person-following logic described in the technical report.
 
 ## Project provenance
 

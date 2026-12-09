@@ -1,7 +1,9 @@
 # Verification and validation
 
-Execute each test in [verification.csv](../tests/verification.csv) under supervision in a clear area. Record actual results, evidence path, date, tester and observed behavior. A visible interface is not a pass. Stop on unsafe motion, unstable mount, thermal problems or loss of control.
+The current implementation has 195 passing mocked tests and limited hardware observations summarized in [Verified results](VERIFIED_RESULTS.md). These are separate forms of evidence. The physical [verification ledger](../tests/verification.csv) preserves its stronger acceptance criteria unless the corresponding test was actually completed.
 
-Use measured distance references, timestamped recordings for latency, and at least 10 minutes of concurrent streaming and sensing for thermal observation. Record starting and ending temperatures and throttling flags. Targets are proposed criteria. Mark NOT IMPLEMENTED or BLOCKED as appropriate.
+For further physical checks, use a clear level floor, a supervising operator, and a stable sensor mount. Record date, test conditions, observed behavior, and evidence. Range calibration should compare three known distances. A ten-minute concurrent streaming/sensing trial should record interruptions, starting/ending CPU temperature, and throttling flags. Neither test is established by isolated dashboard values.
 
-A failed safety test blocks unsupervised motion. Verify local stop and link loss requirements before free patrol. Do not intentionally create collisions.
+Following and patrol have different behavior. Following selects Brisk, uses one HUSKYLENS person detection, and can keep moving during target loss in valid frames; patrol uses local model decisions and bounded batches. Missing ultrasonic echoes are permitted, while retained close readings and real sensor faults block motion. Test turning, target loss, near-person pauses, and stopping independently before claiming reliable route navigation. Do not intentionally create collisions.
+
+Reproduce software checks using the commands in [source instructions](../src/README.md). Repository link checking does not actuate hardware and is not a hardware-validation substitute.

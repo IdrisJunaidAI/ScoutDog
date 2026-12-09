@@ -1,16 +1,16 @@
-# Actual demonstration storyboard
+# Demonstration coverage
 
-Target length: 2 to 5 minutes.
+Use actual robot and dashboard footage. The repository does not yet contain the final recording.
 
-| Time | Show | Narration |
-| --- | --- | --- |
-| 0:00–0:25 | Actual robot and team | Project and web-only scope |
-| 0:25–0:55 | Camera and HuskyLens mount | Vision roles and I2C |
-| 0:55–1:30 | Web application | Live video and telemetry |
-| 1:30–2:10 | Controlled visual patrol | Discrete movement in clear area |
-| 2:10–2:40 | Recognition if working | Learned tag and actual result |
-| 2:40–3:10 | Stop | Stop and explicit reset if supported |
-| 3:10–3:40 | AI patrol if verified | Independent decisions or limitation |
-| 3:40–4:00 | Conclusion | Measured results and future scope |
+| Capability | Evidence the demonstration should show |
+| --- | --- |
+| Hardware changes | HUSKYLENS mounting, OwlSight camera/head modification, and heat sinks where visible |
+| Live monitoring | A changing 720p camera view and actual telemetry |
+| Recognition | A person in view and the dashboard label `person · ID 1` |
+| Direct control | An even Stand, a tested head adjustment, and controlled walking |
+| Following | One person moving ahead and sideways, corresponding forward/curved motion, and behavior when the target leaves view |
+| Stop | The operator activates Stop and motion ends |
 
-Maintain supervision and physical stop access. Record actual footage, not simulation. Avoid private network information and identifiable bystanders. Document failures honestly.
+Explain HUSKYLENS person-category following separately from the local Ollama patrol. A continuous search can keep walking with nobody visible. Show the limitations honestly and keep the robot on a clear level floor with its charger disconnected, an operator beside it, and Stop available. Avoid identifiable bystanders or private screen content.
+
+The team's earlier storyboard targeted 2-5 minutes. The current assignment review did not establish an explicit video-duration requirement. The individual live explanation remains separate from the recording.

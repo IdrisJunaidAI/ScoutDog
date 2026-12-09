@@ -8,4 +8,8 @@
 * [Raspberry Pi documentation](https://www.raspberrypi.com/documentation/)
 * [Historical TempSense project](https://github.com/IdrisJunaidAI/PiDog-TempSense-AI)
 
-Exact hardware specifications and software versions require source and bench verification.
+The technical report identifies the verified Pi environment and the scope of bench observations.
+* [Arducam OwlSight OV64A40 camera documentation](https://docs.arducam.com/Raspberry-Pi-Camera/Native-camera/64MP-OV64A40/)
+* [Picamera2 source](https://github.com/raspberrypi/picamera2)
+* [HUSKYLENS Python protocol reference](https://github.com/HuskyLens/HUSKYLENSPython/blob/master/HUSKYLENS/huskylib.py)
+* [Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs)
