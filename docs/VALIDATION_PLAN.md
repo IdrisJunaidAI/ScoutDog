@@ -7,3 +7,9 @@ For further physical checks, use a clear level floor, a supervising operator, an
 Following and patrol have different behavior. Following selects Brisk, uses one HUSKYLENS person detection, and can keep moving during target loss in valid frames; patrol uses local model decisions and bounded batches. Missing ultrasonic echoes are permitted, while retained close readings and real sensor faults block motion. Test turning, target loss, near-person pauses, and stopping independently before claiming reliable route navigation. Do not intentionally create collisions.
 
 Reproduce software checks using the commands in [source instructions](../src/README.md). Repository link checking does not actuate hardware and is not a hardware-validation substitute.
+
+## Source attribution
+
+Proposed acceptance criteria and evidence boundaries are based on Team 3’s “System Architecture” and “Recorded Verification Results.” These criteria are not represented as completed tests.
+
+Full MLA 9 entries: [Works Cited](REFERENCES.md).

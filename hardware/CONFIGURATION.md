@@ -23,3 +23,9 @@ The forward sensor does not cover sides, rear obstacles or floor edges. The supe
 Inspect connectors, insulation and strain relief with power disconnected. Use a clear level floor, unplug the charger and stay beside the dog during operation; the dashboard cannot detect the cable. Do not scan I2C, alter connections or run a second robot-control process during motion. Stop cancels future software writes without removing servo torque; use the physical power switch when required.
 
 Historical displayed temperatures and distances are preserved in the [evidence register](../docs/EVIDENCE.md). The current [runtime instructions](../src/scoutdog_dashboard/RUNNING.txt) and [technical report](../docs/ScoutDog_Technical_Report.pdf) describe the tested configuration.
+
+## Source attribution
+
+Vendor references: SunFounder (*PiDog* and *SunFounder PiDog Kit 1.0 Documentation*); Arducam; Raspberry Pi (*Picamera2*); and DFRobot. Current deployed settings and operator observations are documented by Team 3.
+
+Full MLA 9 entries: [Works Cited](../docs/REFERENCES.md).

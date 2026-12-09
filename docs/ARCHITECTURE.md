@@ -36,4 +36,10 @@ The controller enforces ownership, a 1.2-second browser lease and a ten-second a
 
 The adapter uses vendor action frames and saved calibration without constructing the full `Pidog()` object. Continuous cycles join gait frames directly; standalone actions and completed patrol batches return to Stand. Stop cancels future writes without removing torque. Following pauses retain the session and restore Stand after an interrupted worker becomes idle. Head control is explicit and bounded; commanded positions are not feedback measurements.
 
-All 195 mocked tests passed. Physical evidence and its limits are summarized in the [technical report](ScoutDog_Technical_Report.pdf); no demonstration video has yet been added.
+All 195 mocked tests passed. Physical evidence and its limits are summarized in the [technical report](ScoutDog_Technical_Report.pdf); the finished demonstration is located in the academic Drive archive, pending playback and duration review.
+
+## Source attribution
+
+Camera integration uses the documented OwlSight and Picamera2 foundations (Arducam; Raspberry Pi, *Picamera2*). HUSKYLENS recognition uses the vendor protocol (DFRobot; HuskyLens). Structured model outputs build on Ollama (“Structured Outputs”), and the adapter reuses vendor gait definitions (SunFounder, *PiDog*). Actual implementation is documented in Team 3’s source.
+
+Full MLA 9 entries: [Works Cited](REFERENCES.md).

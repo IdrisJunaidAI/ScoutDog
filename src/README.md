@@ -37,3 +37,9 @@ The recorded software check passed all 195 mocked tests locally, in the copied s
 | `tests/` | Hardware-free supervisor, protocol, camera and motion tests |
 
 No private keys, credentials, personal camera images or raw hardware logs are required to run this source. A demonstration video has not yet been added. See the [technical report](../docs/ScoutDog_Technical_Report.pdf) for measured and observed scope, and [team attribution](../docs/TEAM_COLLABORATION.md) for project provenance.
+
+## Source attribution
+
+Software foundation: SunFounder (*PiDog*); Raspberry Pi (*Picamera2*); HuskyLens; and Ollama. The source is the current team implementation, not an independent hardware certification.
+
+Full MLA 9 entries: [Works Cited](../docs/REFERENCES.md).

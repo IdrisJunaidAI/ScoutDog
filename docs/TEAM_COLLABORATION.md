@@ -20,3 +20,9 @@ The team added HUSKYLENS, modified the head to accommodate the upgraded OwlSight
 The [earlier TempSense team record](https://github.com/IdrisJunaidAI/PiDog-TempSense-AI/blob/main/docs/TEAM_COLLABORATION.md) documents the preceding project. The [original team portfolio](https://github.com/aarm3-bit/Armani-Roblero-Robotics-Portfolio) provides historical coursework context. Preserve original authorship and licenses. No new software license is assigned until ownership is confirmed.
 
 Canvas student profile links are intentionally omitted from this public repository.
+
+## Source attribution
+
+Team provenance is documented in the historical TempSense repository (Junaid) and the original team portfolio. Vendor foundations retain their original attribution (SunFounder, *PiDog*). No individual task allocation is inferred.
+
+Full MLA 9 entries: [Works Cited](REFERENCES.md).

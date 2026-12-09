@@ -22,4 +22,10 @@ Manual walking and following allow missing ultrasonic echoes. Retained distance 
 
 The [historical photo readings](EVIDENCE.md) remain a record of the earlier interface, including its head-disabled notice. The current source enables the tested head controls. On December 8, the operator confirmed head movement and improved walking after the continuous-gait correction. The final following trial logged 20 completed forward cycles, four completed right curves and 29 dispatches including interrupted movements, followed by operator Stop. These are command-log observations, not measured travel or proof of reliable person tracking.
 
-All 195 mocked tests passed locally and on the Pi. No demonstration video has yet been added. See the [technical report](ScoutDog_Technical_Report.pdf) and [runtime instructions](../src/scoutdog_dashboard/RUNNING.txt).
+All 195 mocked tests passed locally and on the Pi. The finished demonstration file is located in the academic Drive archive, pending playback and duration review. See the [technical report](ScoutDog_Technical_Report.pdf) and [runtime instructions](../src/scoutdog_dashboard/RUNNING.txt).
+
+## Source attribution
+
+The vendor camera and recognition foundations are described by Arducam, Raspberry Pi (*Picamera2*), and DFRobot. The project-specific settings, commands and results are recorded in Team 3’s “System Architecture” and “Recorded Verification Results.”
+
+Full MLA 9 entries: [Works Cited](REFERENCES.md).

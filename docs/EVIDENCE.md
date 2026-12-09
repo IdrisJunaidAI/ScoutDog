@@ -1,6 +1,6 @@
 # Evidence register
 
-The earlier capstone package inventories nine prototype photographs. Their binary files are not present in this repository. The table below preserves that historical inventory and its transcribed observations. Current application and bench results are documented separately in [Verified results](VERIFIED_RESULTS.md), the [technical report](ScoutDog_Technical_Report.pdf), and the [project summary](ScoutDog_Project_Summary.pdf). No final demonstration recording has been supplied for this update.
+The earlier capstone package inventories nine prototype photographs. Their binary files are not present in this repository. The table below preserves that historical inventory and its transcribed observations. Current application and bench results are documented separately in [Verified results](VERIFIED_RESULTS.md), the [technical report](ScoutDog_Technical_Report.pdf), and the [project summary](ScoutDog_Project_Summary.pdf). The academic evidence package now inventories 17 original photographs and three extracted video stills (PE01 through PE20). Its reviewed PDF, original photographs and checksum register are separate submission materials. The final demonstration is identified by the team filename `finished video .mov`; original ScoutDog recordings include IMG_0414.MOV through IMG_0417.MOV. Playback and duration of the finished recording have not been independently verified. Earlier ice-water recordings belong to historical TempSense work.
 
 | ID | Expected file path | Supports | Does not establish |
 | --- | --- | --- | --- |
@@ -15,3 +15,9 @@ The earlier capstone package inventories nine prototype photographs. Their binar
 | E09 | assets/dashboard/temperature_latest.jpg | 63.4°C displayed | Controlled thermal test |
 
 Initial: 84.8°C, 8.09 V, 90 cm. Later: 65.0°C, 8.30 V, 91 cm. Another image: 63.4°C and 90 cm. Temperature difference is 21.4°C; cause and workload equivalence unknown. This is photographic UI evidence, not independent raw logs. Record test conditions, dates, timestamps and evidence for future tests.
+
+## Source attribution
+
+Team 3. *ScoutDog Photographic Evidence*. Fall 2026. Original photographs and video stills, PE01 through PE20. Academic evidence archive. Photographs establish visible conditions, not test acceptance or performance.
+
+Full MLA 9 entries: [Works Cited](REFERENCES.md).

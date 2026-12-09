@@ -6,9 +6,9 @@ Houston Community College • ITAI 2374 Robotics Systems and Applications • Fa
 
 ![Scope](https://img.shields.io/badge/scope-web%20control-2563eb) ![Status](https://img.shields.io/badge/status-integration%20evidence-amber) ![Platform](https://img.shields.io/badge/platform-Raspberry%20Pi%205-64748b)
 
-> **Implementation status:** The working ScoutDog dashboard source, runtime instructions and 195 mocked tests are included. Hardware trials exercised manual motion, head controls, stationary AI watch and direct person following. A demonstration video has not yet been added. These observations do not establish reliable autonomous navigation or individual person identification.
+> **Implementation status:** The working ScoutDog dashboard source, runtime instructions and 195 mocked tests are included. Hardware trials exercised manual motion, head controls, stationary AI watch and direct person following. The finished demonstration file has been identified in the academic Google Drive archive; duration and full playback remain pending verification. These observations do not establish reliable autonomous navigation or individual person identification.
 
-Historical prototype photographs and their availability are listed in the [evidence register](docs/EVIDENCE.md).
+The [evidence register](docs/EVIDENCE.md) distinguishes historical observations from the final implementation. An academic photographic appendix has been prepared separately (17 photographs and three video stills).
 
 ## Project overview
 
@@ -35,12 +35,15 @@ ScoutDog extends the SunFounder PiDog platform with an OwlSight RGB camera and a
 | [Presentation](docs/ScoutDog_Presentation.pptx) / [PDF](docs/ScoutDog_Presentation.pdf) | Twelve-slide team presentation |
 | [Verified results](docs/VERIFIED_RESULTS.md) | Mocked tests and bounded physical observations |
 | [Release checklist](docs/RELEASE_CHECKLIST.md) | Final quality gates |
+| [Works Cited (MLA 9)](docs/REFERENCES.md) | Consolidated academic references |
+| [Requirements traceability](docs/TRACEABILITY.md) | Requirements and evidence |
+| [Risk assessment](docs/RISK_ASSESSMENT.md) | Operational risk and limitations |
 
 ## Physical implementation
 
 The physical prototype photographs document the vision stack and Robot HAT+ 5.
 
-The RGB camera provides environmental imagery. HuskyLens performs onboard recognition and reports structured results through I2C. The ultrasonic sensor reports forward distance. The Raspberry Pi 5 coordinates the web application and robot control through Robot HAT+ 5.
+The RGB camera provides environmental imagery (Arducam; Raspberry Pi, *Picamera2*). HuskyLens performs onboard recognition and reports structured results through I2C (DFRobot; HuskyLens). The ultrasonic sensor reports forward distance. The Raspberry Pi 5 coordinates the web application and robot control through Robot HAT+ 5.
 
 ## Mission Control evidence
 
@@ -153,3 +156,9 @@ I welcome professional collaboration, technical discussions and research opportu
 ## License and attribution
 
 The ScoutDog repository does not yet have a confirmed project license. The historical TempSense MIT license does not automatically establish licensing for ScoutDog. Third party components retain their respective licenses. See [team attribution](docs/TEAM_COLLABORATION.md) for collaboration and provenance.
+
+## Source attribution
+
+The project extends vendor software and documented hardware (SunFounder, *PiDog*; Arducam; DFRobot; Raspberry Pi, *Picamera2*; Ollama). Implementation claims and reported physical observations are supported by Team 3’s “System Architecture” and “Recorded Verification Results.”
+
+Full MLA 9 entries: [Works Cited](docs/REFERENCES.md).

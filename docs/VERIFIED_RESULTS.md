@@ -11,7 +11,7 @@ December 8, 2026. These results describe the configured Raspberry Pi prototype a
 | Person category | The operator confirmed `person · ID 1` on the dashboard when HUSKYLENS detected the person. | Category recognition, not individual identity or accuracy measurement. |
 | Stationary AI watch | At 16:05:45-16:05:49 Central, the planner chose Object recognition, the sensor acknowledged the mode, and a real person detection stopped the session. | No leg cycles in this watch test. |
 | AI walking | The 16:15:20-16:17:14 run logged four Normal-speed cycles and disarmed near its time budget. | Later Brisk three-cycle AI batches have not received a separate physical trial. |
-| Revised following | The 16:38:27-16:40:52 run logged 20 completed forward cycles and four completed right curves. Of 29 movement dispatches, five were interrupted; no left curve completed. | Command completion is not a measured tracking-success rate. Final video has not been supplied for review. |
+| Revised following | The 16:38:27-16:40:52 run logged 20 completed forward cycles and four completed right curves. Of 29 movement dispatches, five were interrupted; no left curve completed. | Command completion is not a measured tracking-success rate. The finished video file has been identified; content review is pending. |
 | Follow interactions | Logs show person detection/reacquisition, search through missing detections, and Stand recovery for near or multiple detections. Operator Stop ended the run at 16:40:52; final state was inactive and disarmed. | Stop latency, room navigation, and same-person identity were not measured. |
 | Camera analysis | A Qwen snapshot description returned after about 125 seconds. Combined camera-informed watch timed out without decisions or motion. | Advisory experimental analysis; OwlSight images do not steer following. |
 
@@ -26,3 +26,9 @@ node --check static/app.js
 ```
 
 Pillow is required for the camera-image tests. See [RUNNING.txt](../src/scoutdog_dashboard/RUNNING.txt) for the configured system dependencies and hardware launch instructions.
+
+## Source attribution
+
+Team 3’s internal December 8 session observations and command logs are the source of reported results. The public [test ledger](../tests/verification.csv) distinguishes completed observations from unexecuted criteria. No new hardware test is claimed by this documentation update.
+
+Full MLA 9 entries: [Works Cited](REFERENCES.md).

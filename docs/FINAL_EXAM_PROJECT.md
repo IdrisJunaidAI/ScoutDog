@@ -12,8 +12,15 @@
 | Team presentation | [PowerPoint](ScoutDog_Presentation.pptx) / [PDF](ScoutDog_Presentation.pdf) | Presentation artifact; not evidence that an oral presentation occurred. |
 | Ethical reflection | [Reflection](ETHICS.md) | Privacy, category recognition, supervision, and honest evaluation. |
 | Verification | [Results](VERIFIED_RESULTS.md) / [physical test ledger](../tests/verification.csv) | Actual observations separated from unexecuted acceptance criteria. |
-| Demonstration recording | No file supplied | Record and review actual robot and dashboard footage. |
+| Demonstration recording | Academic Drive submission index | Finished file identified; duration and playback review pending. |
+| Photographic evidence | Separate academic evidence package | 17 original photographs and three extracted stills; register and PDF prepared. |
+| MLA citation baseline | [Works Cited](REFERENCES.md) | Revised academic copies are supplied separately; legacy binary files remain until replaced. |
+| Supplementary engineering records | [Traceability](TRACEABILITY.md) / [Risk assessment](RISK_ASSESSMENT.md) | Documented evidence boundaries and open risks. |
 
 The current Canvas assignment review identified a working original robot demonstration, source code, a short purpose/foundation/independent-contribution summary, and an individual live code/design explanation without notes prepared by others. The repository's earlier checklist also proposed a 4-6-page report, 10-12-slide team presentation, and 2-5-minute video; those formats are useful package targets, not independently confirmed requirements of the current assignment page.
 
 A recording supports the demonstration and does not replace the individual live explanation. Each member should explain their actual contributions in their own words. See [team collaboration](TEAM_COLLABORATION.md) and [deliverable status](RELEASE_CHECKLIST.md). No grade or completed-examination claim is made.
+
+## Submission note
+
+The accompanying MLA 9 submission package includes revised report, summary, presentation, ethical reflection and photographic evidence documents. The original repository PDF/PPTX artifacts are preserved and have not been replaced by the new binary files in this update. See [Works Cited](REFERENCES.md).
